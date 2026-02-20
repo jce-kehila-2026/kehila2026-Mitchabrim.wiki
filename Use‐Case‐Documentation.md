@@ -337,4 +337,3 @@ The reports can be displayed visually (tables or charts) or exported for printin
 - A report reflecting the current system data is generated.
 - The report becomes available for viewing or exporting.
 
-## User Use cases:
