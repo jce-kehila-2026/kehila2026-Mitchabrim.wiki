@@ -11,5 +11,7 @@
 
 ## Non-Functional Requirements
    #The system must ensure information privacy, ensuring that data is used solely for project management purposes and is not shared with unauthorized parties.
+
    #The system must restrict access to the internal management system so that only authorized users (Project Manager and Coordinators) can log in and use it.
+
    #The system must perform an automatic backup of the entire database every 24 hours on a fixed and regular schedule.
