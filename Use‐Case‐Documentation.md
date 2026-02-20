@@ -4,7 +4,7 @@
 * Database
 
 ## Use-Case UML
-<img width="1400" height="1120" alt="image" src="https://github.com/user-attachments/assets/b1a0c284-b32f-4182-8077-45f691b19227" />
+<img width="100" height="1120" alt="image" src="https://github.com/user-attachments/assets/b1a0c284-b32f-4182-8077-45f691b19227" />
 
 # Use-Case Templates
 
