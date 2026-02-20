@@ -1,5 +1,5 @@
 ## System Actors
-* Vesitor
+* Visitor
 * Admin
 
 ## Use-Case UML
