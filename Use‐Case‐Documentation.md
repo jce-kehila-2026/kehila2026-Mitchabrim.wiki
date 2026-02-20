@@ -107,7 +107,7 @@ This use case allows public website visitors to submit their personal details fo
 - Internet connection is available
 - A functional web browser is available
 
-## Basic Flow (Happy Path)
+## Basic Flow
 
 1. The visitor searches for the project website using a search engine.
 2. The visitor enters the official project website.
@@ -303,7 +303,7 @@ The reports can be displayed visually (tables or charts) or exported for printin
 - The administrator is successfully logged into the system.
 - Relevant data is already stored in the database.
 
-## Basic Flow (Happy Path)
+## Basic Flow 
 
 1. The administrator selects the "Reports and Statistics" section from the main menu.
 2. The system displays the available report types.
