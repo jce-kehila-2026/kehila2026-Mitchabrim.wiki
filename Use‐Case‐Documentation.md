@@ -99,7 +99,7 @@ This use case allows public website visitors to submit their personal details fo
 
 ## Actors
 
-- Primary Actor: Visitor
+- Visitor
 - DB (Database)
 
 ## Preconditions
@@ -295,7 +295,7 @@ The reports can be displayed visually (tables or charts) or exported for printin
 
 ## Actors
 
-- Primary Actor: Admin
+- Admin (System Administrator)
 - DB (Database)
 
 ## Preconditions
