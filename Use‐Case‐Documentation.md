@@ -6,206 +6,335 @@
 ## Use-Case UML
 <img width="1600" height="1120" alt="image" src="https://github.com/user-attachments/assets/b1a0c284-b32f-4182-8077-45f691b19227" />
 
-
-# Use Case Templates
+# Use-Case Templates
 
 ---
 
-# 1️⃣ Use Case: Manage Media Gallery
+# Use Case 1: Manage Media Gallery
 
-## Brief Description
-This use case enables the system administrator to upload images related to project activities, organize them under specific categories, and manage them by viewing, downloading, or deleting when necessary.
+## Brief Description:
 
-## Actors
+This use case enables the system administrator to upload images related to project activities, organize them under specific categories (such as Parliaments, Volunteers, Holidays, Publishing & Marketing), and manage them by viewing, downloading, or deleting when necessary, for documentation or promotional purposes.
+
+## Actors:
+
 - Admin (System Administrator)
 - DB (Database / Storage System)
 
-## Preconditions
+## Preconditions:
+
 - The administrator is logged into the system.
 - The system contains a "Manage Media Gallery" option.
 
-## Basic Flow
+## Basic Flow:
+
 1. The administrator enters the Media Gallery section.
-2. The system displays available categories.
-3. The administrator selects or creates a category.
-4. The administrator uploads an image.
-5. The administrator selects visibility (Public / Private).
-6. The system stores the image and metadata.
+2. The system displays available categories/topics (Parliaments, Volunteers, Holidays, etc.).
+3. The administrator selects a category or creates a new one.
+4. The administrator clicks "Upload Image".
+5. The administrator selects an image from their device.
+6. The administrator specifies the image visibility status:
+   - Public (visible to website visitors), or
+   - Private (stored for internal use only).
+7. The system uploads the image to the database / storage system.
+8. The system saves image metadata, including:
+   - Category
+   - Date
+   - File name
+   - Visibility status (Public / Private)
+9. If the image is marked Public → The system enables its display on the promotional website.
+10. The system displays a success confirmation message.
+11. The image appears within the selected category gallery.
+
+## Alternate Flows:
+
+### A2 – Upload Image via Drag & Drop:
+
+1. The administrator selects an image from their device.
+2. The administrator drags the image into the upload area.
+3. The administrator drops the image into the designated zone.
+4. The system detects the drag-and-drop action.
+5. The system uploads the image to the database / storage system.
+6. The system saves the image metadata and links it to the selected category.
 7. The system displays a success confirmation message.
 
+## Exception Flows:
+
+### E1 – Image Upload Failure:
+
+- If the file is unsupported or corrupted:
+  - The system displays an error message.
+  - The image is not saved.
+
+### E2 – Internet Connection Failure:
+
+- If the connection fails during upload:
+  - The system displays an error message.
+  - The image is not recorded.
+
+### E3 – File Size Limit Exceeded:
+
+- If the image exceeds the allowed size:
+  - The system displays a warning message.
+  - The administrator is prompted to choose a smaller file.
+
+## Postconditions:
+
+- The image is stored in the storage system.
+- The image is linked to the correct category.
+- The image becomes available for viewing or downloading.
+- The database is updated with the image information.
+
+---
+
+# Use Case 2: Submit Join Request
+
+## Brief Description
+
+This use case allows public website visitors to submit their personal details for one of the following purposes:
+
+- Joining as a volunteer
+- Submitting an inquiry
+- Connecting a new elderly person to the project
+
+## Actors
+
+- Primary Actor: Visitor
+
+## Preconditions
+
+- Internet connection is available
+- A functional web browser is available
+
+## Basic Flow (Happy Path)
+
+1. The visitor searches for the project website using a search engine.
+2. The visitor enters the official project website.
+3. The visitor clicks on the "Join Us" link.
+4. The system displays a data entry form containing the following fields:
+   - Full Name
+   - Phone Number
+   - Request Purpose (Volunteer / Inquiry / Elderly Connection)
+5. The visitor enters all required information correctly.
+6. The visitor clicks the "Submit" button.
+7. The system validates:
+   - Completion of mandatory fields
+   - Correct phone number format
+8. The system stores the request in the database.
+9. The system displays a confirmation message indicating successful submission.
+10. The use case ends.
+
 ## Alternative Flow
-**A1 – Drag & Drop Upload**
-1. The administrator drags and drops an image.
-2. The system uploads and saves metadata.
-3. The system displays success confirmation.
+
+### Scenario 1: Direct Website Access
+
+1. The visitor accesses the website directly via a saved bookmark.
+2. The flow resumes at step (3) of the Basic Flow.
 
 ## Exception Flows
-**E1 – Unsupported File**
-- System shows error message.
-- Image is not saved.
 
-**E2 – Connection Failure**
-- System shows error message.
-- Upload is canceled.
+### Scenario 1: Missing Mandatory Data
 
-**E3 – File Too Large**
-- System shows warning.
-- Administrator must select smaller file.
+- The system detects incomplete mandatory fields.
+- The system displays an alert identifying the required fields.
+- The flow resumes at step (5) of the Basic Flow.
 
 ## Postconditions
-- Image is stored.
-- Image linked to correct category.
-- Database updated.
+
+- The visitor’s request is successfully stored in the database.
+- The request becomes available for administrative processing.
 
 ---
 
-# 2️⃣ Use Case: Submit Join Request
+# Use Case 3: Manage Elderly Records
 
-## Brief Description
-Allows visitors to submit a request to join as a volunteer, submit an inquiry, or connect an elderly person.
+## Brief Description:
 
-## Actors
-- Visitor
+This use case enables the system administrator to manage elderly records within the system, including adding a new elderly person, modifying existing records, viewing details, searching, and updating status (such as deceased or inactive).
 
-## Preconditions
-- Internet connection available.
-- Functional browser available.
+## Actors:
 
-## Basic Flow
-1. Visitor enters website.
-2. Visitor clicks "Join Us".
-3. Visitor fills required form.
-4. System validates data.
-5. System stores request.
-6. System displays confirmation.
+- Admin (System Administrator)
+- DB (Database)
 
-## Alternative Flow
-**A1 – Direct Access**
-- Visitor accesses via bookmark.
-- Flow resumes at Step 3.
+## Preconditions:
 
-## Exception Flow
-**E1 – Missing Data**
-- System shows alert.
-- Visitor completes missing fields.
+- The administrator is logged into the system.
+- The system contains a "Manage Elderly" option.
 
-## Postconditions
-- Request stored in database.
-- Available for admin review.
+## Basic Flow (Normal Scenario – View / Edit Elderly Record):
+
+1. The administrator enters the Manage Elderly section.
+2. The system displays the list of regions (7 regions in Jerusalem).
+3. The administrator selects a specific region.
+4. The system displays neighborhoods within the selected region.
+5. The administrator selects a neighborhood.
+6. The system displays a list of elderly persons sorted by last name, then first name.
+7. The administrator selects an elderly record.
+8. The system displays the full details of the elderly person, including:
+   - Name
+   - Address
+   - Phone numbers
+   - Marital status
+   - Language
+   - Assigned volunteer
+   - Notes
+9. The administrator modifies one or more fields (e.g., phone number or address).
+10. The system saves the updates to the database.
+11. The system displays a success confirmation message.
+
+## Alternate Flows:
+
+### A1 – Add New Elderly Record:
+
+1. The administrator clicks "Add New Elderly".
+2. The system displays a new data entry form.
+3. The administrator enters all required information.
+4. The flow continues from Step 10 of the Basic Flow.
+
+### A2 – Delete Elderly Record:
+
+1. The administrator clicks "Delete".
+2. The system displays a confirmation message.
+3. The administrator confirms the deletion.
+4. The system removes the record from the database.
+5. The system returns to the main interface.
+
+## Exception Flows:
+
+### E1 – Missing Required Data During Creation:
+
+- If mandatory information is not provided:
+  - The system displays an error message.
+  - The record is not saved.
+
+### E2 – Duplicate or Invalid ID Number:
+
+- If the ID number already exists or is invalid:
+  - The system displays a warning message.
+  - The system prevents record creation.
+
+## Postconditions:
+
+- The elderly record is successfully saved or updated in the database.
 
 ---
 
-# 3️⃣ Use Case: Manage Elderly Records
+# Use Case 4: Manage Parliaments
+
+## Brief Description:
+
+This use case enables the system administrator to create and manage parliaments associated with elderly participants. This includes adding new parliaments, assigning accompanying volunteers, managing participant lists, recording attendance, and documenting communication attempts with participants.
+
+## Actors:
+
+- Admin (System Administrator)
+- DB (Database)
+
+## Preconditions:
+
+- The administrator is logged into the system.
+- The system contains a "Manage Parliaments" option.
+
+## Basic Flow (Update Parliament Information):
+
+1. The administrator enters the Manage Parliaments section.
+2. The system displays the list of existing parliaments.
+3. The administrator selects a specific parliament.
+4. The system displays the parliament details.
+5. The administrator updates the parliament information, such as:
+   - Adding or removing participants
+   - Changing the accompanying volunteer
+6. If a meeting is scheduled:
+   - The administrator sets the meeting date
+   - The administrator updates the attendance field
+7. The administrator saves the changes.
+8. The system updates the data in the database.
+9. The system displays a success confirmation message.
+
+## Alternate Flows:
+
+### A1 – Add New Parliament:
+
+1. The administrator selects "Add New Parliament".
+2. The administrator enters the parliament name and location.
+3. The system saves the data.
+4. The new parliament appears in the list.
+
+## Exception Flows:
+
+### E1 – No Accompanying Volunteer Selected:
+
+- If the administrator attempts to save a parliament without assigning a volunteer:
+  - The system displays a warning message.
+
+### E2 – Duplicate Participant Added:
+
+- If an elderly participant is already registered in the same parliament:
+  - The system displays a warning message.
+  - The system prevents duplication.
+
+## Postconditions:
+
+- The parliament data is successfully saved in the system.
+
+---
+
+# Use Case 5: Generate Reports
 
 ## Brief Description
-Allows administrator to add, edit, view, or delete elderly records.
+
+This use case allows the administrator to generate detailed or statistical reports from the system, such as:
+
+- Elderly-related reports
+- Volunteer reports
+- Financial reports
+
+The reports can be displayed visually (tables or charts) or exported for printing.
 
 ## Actors
-- Admin
-- DB
+
+- Primary Actor: Admin
 
 ## Preconditions
-- Administrator logged in.
-- Manage Elderly option exists.
 
-## Basic Flow
-1. Admin selects region.
-2. Admin selects neighborhood.
-3. System displays elderly list.
-4. Admin selects record.
-5. Admin updates details.
-6. System saves changes.
+- The administrator is successfully logged into the system.
+- Relevant data is already stored in the database.
+
+## Basic Flow (Happy Path)
+
+1. The administrator selects the "Reports and Statistics" section from the main menu.
+2. The system displays the available report types.
+3. The administrator selects the desired report type.
+4. The administrator specifies the required filters.
+5. The administrator clicks the "Generate Report" button.
+6. The system processes the data and retrieves updated information from the database.
+7. The system displays the report in a structured format (table or charts).
+8. The administrator selects the "Export / Print" option.
+9. The system generates a file in the selected format (PDF or Excel).
+10. The use case ends.
 
 ## Alternative Flows
-**A1 – Add New Elderly**
-- Admin selects "Add New".
-- Admin enters details.
-- System saves record.
 
-**A2 – Delete Record**
-- Admin confirms deletion.
-- System removes record.
+### Scenario 1: Using Saved Filters
 
-## Exception Flows
-**E1 – Missing Required Data**
-- System shows error.
-- Record not saved.
-
-**E2 – Duplicate ID**
-- System shows warning.
-- Record not created.
-
-## Postconditions
-- Record updated successfully.
-
----
-
-# 4️⃣ Use Case: Manage Parliaments
-
-## Brief Description
-Allows administrator to create and manage parliaments and participants.
-
-## Actors
-- Admin
-- DB
-
-## Preconditions
-- Administrator logged in.
-- Manage Parliaments option exists.
-
-## Basic Flow
-1. Admin selects parliament.
-2. Admin updates participants or volunteer.
-3. Admin saves changes.
-4. System updates database.
-
-## Alternative Flow
-**A1 – Add Parliament**
-- Admin enters parliament details.
-- System saves and displays new entry.
+1. The administrator selects the desired report type.
+2. The administrator chooses the "Saved Filters" option.
+3. The system loads the predefined report criteria.
+4. The flow resumes at step (6) of the Basic Flow.
 
 ## Exception Flows
-**E1 – No Volunteer Assigned**
-- System shows warning.
 
-**E2 – Duplicate Participant**
-- System prevents duplication.
+### Scenario 1: No Data Matching Filters
 
-## Postconditions
-- Parliament data saved.
-
----
-
-# 5️⃣ Use Case: Generate Reports
-
-## Brief Description
-Allows administrator to generate system reports and export them.
-
-## Actors
-- Admin
-
-## Preconditions
-- Administrator logged in.
-- Data exists in database.
-
-## Basic Flow
-1. Admin selects Reports section.
-2. Admin selects report type.
-3. Admin applies filters.
-4. Admin generates report.
-5. System displays report.
-6. Admin exports report.
-
-## Alternative Flow
-**A1 – Saved Filters**
-- Admin loads saved filters.
-- Flow resumes from generation step.
-
-## Exception Flow
-**E1 – No Matching Data**
-- System displays message.
-- Admin adjusts filters.
+- The system detects that no data matches the selected filters.
+- The system displays a message:
+  - "No results match the selected criteria."
+- The flow resumes at step (4) of the Basic Flow.
 
 ## Postconditions
-- Report generated and available for export.
+
+- A report reflecting the current system data is generated.
+- The report becomes available for viewing or exporting.
+
 ## User Use cases:
