@@ -48,7 +48,7 @@ To maintain separation of concerns and simplify future scalability, the system a
 | Layer | Responsibility |
 |-------|----------------|
 | **Presentation Layer** | Handles all user-facing interfaces, forms, screens, and dashboard interactions |
-| **Logic Layer (Middleware)** | Handles validation, workflow processing, assignments, calculations, and business rules |
+| **Logic Layer ** | Handles validation, workflow processing, assignments, calculations, and business rules |
 | **Data Layer** | Handles persistent storage of records, transactions, attendance logs, and media repositories |
 
 ---
@@ -125,7 +125,7 @@ The Presentation Layer is structured to ensure:
 
 
 
-## Logic Layer (Middleware)
+## Logic Layer 
 
 The **Logic Layer** functions as the service-processing core of the Mitchabrim platform. It operates between the user-facing interfaces and the database layer, ensuring that all institutional actions are validated, processed, routed, and stored according to predefined organizational rules.
 
@@ -143,7 +143,6 @@ The Logic Layer is responsible for:
 - Coordinating parliament participation records
 - Managing volunteer availability and assignment readiness
 - Handling delivery tracking and assignment workflows
-- Processing financial operations
 - Managing media-related records
 - Executing dynamic search and filtering
 - Generating institutional reports
