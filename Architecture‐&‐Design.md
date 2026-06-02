@@ -248,6 +248,6 @@ Includes:
 
 
 ## Database Schema Design
-<img width="1000" height="700" alt="WhatsApp Image 2026-04-27 at 2 05 35 PM" src="https://github.com/user-attachments/assets/a3ed415a-b0be-4d97-bcb1-5409902e8e6b" />
+<img width="1300" height="867" alt="image" src="https://github.com/user-attachments/assets/262c0c6c-e444-4326-82d9-d214345d2077" />
 
 
