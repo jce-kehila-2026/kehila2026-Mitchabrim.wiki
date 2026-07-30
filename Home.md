@@ -22,7 +22,7 @@ The platform includes:
 
 ## Wiki Guide
 
-- [Project Overview](Project-Overview)
+- [Project Overview](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Project%E2%80%90Overview)
 - [User Guide](User-Guide)
 - [Installation and Maintenance](Installation-and-Maintenance)
 - [Permissions and Security](Permissions-Security)
