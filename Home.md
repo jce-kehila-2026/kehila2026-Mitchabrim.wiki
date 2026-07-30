@@ -24,13 +24,13 @@ The platform includes:
 
 - [Project Overview](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Project%E2%80%90Overview)
 - [User Guide](User-Guide)
-- [Installation and Maintenance](Installation-and-Maintenance)
-- [Permissions and Security](Permissions-Security)
-- [Architecture & Design](Architecture-&-Design)
-- [Risk Assessment](Risk-Assessment)
-- [System Requirements](System-Requirements)
-- [Test Plan](Test-Plan)
-- [Use Case Documentation](Use-Case-Documentation)
+- [Installation and Maintenance](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Installation%E2%80%90and%E2%80%90Maintenance)
+- [Permissions and Security](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Permissions%E2%80%90Security)
+- [Architecture & Design](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Architecture%E2%80%90&%E2%80%90Design)
+- [Risk Assessment](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Risk%E2%80%90Assessment)
+- [System Requirements](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/System%E2%80%90Requirements)
+- [Test Plan](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Test%E2%80%90Plan)
+- [Use Case Documentation](https://github.com/jce-kehila-2026/kehila2026-Mitchabrim/wiki/Use%E2%80%90Case%E2%80%90Documentation)
 
 ## Additional Links
 - Contact: `052-6993404` — `zavdazkyjudit@gmail.com`
