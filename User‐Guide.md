@@ -65,6 +65,7 @@ Use the account menu to review personal information, update available fields, an
 
 ## Volunteer Guide
 
+Link to the full explanation of the volunteer portal :https://drive.google.com/drive/u/1/folders/10cYs3fdN040xfPRdKMXs-gFhor7V-lel
 
 ### Volunteer Dashboard
 
