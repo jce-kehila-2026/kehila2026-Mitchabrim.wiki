@@ -47,6 +47,8 @@ https://drive.google.com/drive/u/1/folders/104ij2djNMYDYoyTPw3GbrtPl4hRrD8zz
 
 Maintain useful links and the image library, including categories and public visibility.
 
+Images appear as compact cards in the All Images, Gallery Images, and Site Images tabs. Select the three-dot button to expand a card and show the actions available for that image, such as making it public or private, adding it to or removing it from the gallery, assigning it as a site image, copying its link, or deleting it. Available actions depend on image state and user permissions, and the system prevents referenced images from being made private or deleted unless the protection checks pass.
+
 ### Organizations and Contacts
 
 Manage partner organizations and their contact persons.
