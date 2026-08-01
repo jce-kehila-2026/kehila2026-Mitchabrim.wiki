@@ -46,7 +46,7 @@ https://drive.google.com/drive/u/1/folders/104ij2djNMYDYoyTPw3GbrtPl4hRrD8zz
 ### Links and Images
 
 Maintain useful links and the image library, including categories and public visibility.
-
+https://drive.google.com/file/d/1CMfZfKXV5oeJL69V2wniGjX4lHvJ-XBJ/view?usp=sharing
 
 
 ### Organizations and Contacts
@@ -62,11 +62,12 @@ https://drive.google.com/file/d/1OrJ-mkk61Ojx5xUA_Qr0XBFxDE3t31vm/view?usp=shari
 ### Website Content
 
 Update information shown on the public website. Review changes before saving and verify the public page afterward.
+https://drive.google.com/file/d/1spwP87RdpVINIHY9YpBYGUL45qOK-dVu/view?usp=sharing
 
 ### Settings and Users
 
 Manage general settings, user accounts, permissions, and supporting reference data.
-
+https://drive.google.com/file/d/14g8mQPIYYgjTvLmycN3AKUaybKKgyrSQ/view?usp=sharing
 ## Volunteer Guide
 
 Link to the full explanation of the volunteer portal :https://drive.google.com/file/d/1ZdNsNygaV0PbUJXuT94pnXNAe4XQQwzn/view?usp=sharing
